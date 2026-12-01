@@ -62,6 +62,8 @@ last updated: sep 23, 2026.
 51. among the thugs (bill buford) - 8/29/26 11:10 PM
 52. butcher's crossing - 10/16/26 6:56 AM
 53. 孔乙己 - 鲁迅 - 10/30/26 10:54 PM
+54. the jaunt (king) - 11/24/26 2:48 PM
+55. the spy who came in from the cold - thanksgiving 2026 12:55 PM
 
 **priority read list**
 1. letters to a young poet
@@ -89,6 +91,9 @@ last updated: sep 23, 2026.
 23. faulkner absalom absalom
 24. house of mirth
 25. madame bovary
+26. Weir of Hermiston
+27. A Heart So White
+
 
 **favorite poems**
 
@@ -121,6 +126,8 @@ last updated: sep 23, 2026.
 27. L'albatros (baudelaire)
 28. Batter my heart, three-person'd God
 29. Je t'adore à l'égal de la voûte nocturne
+30. 30 Cents, two transfers, love
+31. The Passing of the Gael
 
 **to read (in no particular order despite what numbering may suggest)**
 
@@ -333,6 +340,9 @@ last updated: sep 23, 2026.
 208. Diary of a Man in Despair
 209. the biggest game in town
 210. abc of reading ezra pound
+211. Double Star
+212. Memoirs of the Duke de Saint-Simon
+
 
 
 

@@ -72,3 +72,9 @@ last updated: september 23, 2026.
 51. well next time i do something, notice it!
 52. make a hole make it wide! (james earl jones)
 53. massive massive quantities and a glass of water sweetheart my socks are on fire!
+54. i don't have all day to talk to my many fans
+55. it's a mistake to confuse pity with love
+56. seeking something missing missing something left behind
+57. if you're down to the river, i hope you'll drop in
+58. you died at Alcatraz, all right goodbye walker
+59. you're a very bad man walker! a very destructive man
