@@ -93,6 +93,8 @@ last updated: sep 23, 2026.
 25. madame bovary
 26. Weir of Hermiston
 27. A Heart So White
+28. tropic of capricorn
+29. The Maurizius Case
 
 
 **favorite poems**
@@ -342,8 +344,19 @@ last updated: sep 23, 2026.
 210. abc of reading ezra pound
 211. Double Star
 212. Memoirs of the Duke de Saint-Simon
-
-
+213. Farewell, My Lovely
+214. jack's return home
+215. still in a dream simon reynolds
+216. the suicides antonio di benedetto
+217. the disappearing act maria stepanova
+218. i used tho be charming the rest of eve babitz
+219. crazy cock henry miller
+220. boredom alberto moravia
+221. season of migration to the north
+222. the houseguest
+223. am i a redundant human being
+224. europeana patrik ourednik
+225. conversations in sicily elio vittorini
 
 
 **art books**

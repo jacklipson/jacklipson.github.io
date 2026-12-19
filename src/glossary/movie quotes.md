@@ -78,3 +78,4 @@ last updated: september 23, 2026.
 57. if you're down to the river, i hope you'll drop in
 58. you died at Alcatraz, all right goodbye walker
 59. you're a very bad man walker! a very destructive man
+60. we're lovers we dont need money (husbands)
