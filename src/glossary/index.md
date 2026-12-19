@@ -11,6 +11,8 @@ a little glossary of my stuff.
 <br>
 <a href="/glossary/ten"> ten </a>
 <br>
+<a href="/glossary/newtab/"> newtab </a>
+<br>
 <a href="/glossary/words"> words </a>
 <br>
 <a href="/glossary/movie quotes"> movie quotes </a>
